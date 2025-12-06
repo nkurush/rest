@@ -1,0 +1,8 @@
+spring:
+  main:
+    allow-circular-references: true
+server:
+  port: 8081
+app:
+  check-client-api-header: true
+  client-api-key: 12345
